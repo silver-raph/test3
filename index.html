@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Raphaëlle Perrault — Design Graphique & Illustration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">Raphaëlle Perrault <span class="logo-heart">♥</span></div>
+    <ul>
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#works">Projets</a></li>
+      <li><a href="#contact" class="btn-nav">On collabore ? ✦</a></li>
+    </ul>
+    <button class="burger" onclick="document.querySelector('nav ul').classList.toggle('open')">☰</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <!-- Orbes holographiques -->
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+
+    <!-- Grille Y2K -->
+    <div class="hero-grid"></div>
+
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-badge">✦ Design Graphique & Illustration</div>
+        <h1>
+          Des marques<br>
+          <em class="chrome-text">audacieuses</em><br>
+          qui vous<br>
+          ressemblent
+        </h1>
+        <p class="hero-sub">Je crée des identités visuelles avec du caractère, de la cohérence et une vraie personnalité — parce que votre marque mérite d'être inoubliable.</p>
+        <div class="hero-ctas">
+          <a href="#works" class="btn-holo">Voir mes projets</a>
+          <a href="#contact" class="btn-ghost">Travaillons ensemble →</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hs"><b>+50</b><span>projets</span></div>
+          <div class="hs-sep">✦</div>
+          <div class="hs"><b>5 ans</b><span>d'xp</span></div>
+          <div class="hs-sep">✦</div>
+          <div class="hs"><b>100%</b><span>passion</span></div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- Carte Nokia holographique -->
+        <div class="nokia-card">
+          <div class="nokia-screen">
+            <div class="nokia-scanlines"></div>
+            <div class="nokia-content">
+              <div class="nokia-signal">▌▌▌▌▌</div>
+              <div class="nokia-name">Raphaëlle P.</div>
+              <div class="nokia-status">● Design & Illustration</div>
+              <div class="nokia-msg">New message from client ♥</div>
+            </div>
+          </div>
+          <div class="nokia-sticker s1">Graphiste ✦</div>
+          <div class="nokia-sticker s2">♥ Branding</div>
+          <div class="nokia-sticker s3">Y2K</div>
+        </div>
+
+        <!-- Étoiles flottantes -->
+        <svg class="fstar fs1" viewBox="0 0 100 100"><path d="M50 0C50 0 53 47 100 50 100 50 53 53 50 100 50 100 47 53 0 50 0 50 47 47 50 0Z"/></svg>
+        <svg class="fstar fs2" viewBox="0 0 100 100"><path d="M50 0C50 0 53 47 100 50 100 50 53 53 50 100 50 100 47 53 0 50 0 50 47 47 50 0Z"/></svg>
+        <svg class="fstar fs3" viewBox="0 0 100 100"><path d="M50 0C50 0 53 47 100 50 100 50 53 53 50 100 50 100 47 53 0 50 0 50 47 47 50 0Z"/></svg>
+
+        <!-- Pills flottantes -->
+        <div class="pill-float p1">Brand Identity</div>
+        <div class="pill-float p2">Illustration ✦</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-photo-wrap">
+      <div class="holo-frame">
+        <div class="holo-inner">
+          <img src="maphoto.jpg" alt="Raphaëlle Perrault"/>
+        </div>
+        <div class="holo-border"></div>
+        <div class="ab-sticker st1">Graphiste ✦</div>
+        <div class="ab-sticker st2">♥ Branding</div>
+        <div class="ab-sticker st3">Illustratrice</div>
+      </div>
+    </div>
+    <div class="about-text">
+      <span class="label">— À propos</span>
+      <h2>Bonjour, je suis<br><em>Raphaëlle</em> ♥</h2>
+      <p>Graphiste et illustratrice indépendante, je me spécialise dans le branding pour des marques qui osent avoir une vraie personnalité. Mon approche mêle sensibilité artistique, stratégie et une bonne dose de caractère.</p>
+      <p>Je crois qu'une bonne identité visuelle, c'est bien plus qu'un beau logo — c'est un écosystème cohérent qui raconte votre histoire à chaque point de contact.</p>
+      <a href="#contact" class="btn-holo">Discutons de votre projet ✦</a>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="services-head">
+      <span class="label">— Services</span>
+      <h2>Ce que je crée<br>pour vous <span class="hot-pink">✦</span></h2>
+    </div>
+    <div class="scards">
+      <div class="scard">
+        <div class="scard-holo"></div>
+        <div class="scard-n">01</div>
+        <div class="scard-ico">✦</div>
+        <h3>Brand Identity</h3>
+        <p>Logo, charte graphique, typographie, palette. Une identité complète et cohérente.</p>
+        <div class="scard-tags"><span>Logo</span><span>Charte</span><span>Guidelines</span></div>
+      </div>
+      <div class="scard">
+        <div class="scard-holo"></div>
+        <div class="scard-n">02</div>
+        <div class="scard-ico">♥</div>
+        <h3>Direction Artistique</h3>
+        <p>Vision globale, storytelling visuel, cohérence sur tous vos supports.</p>
+        <div class="scard-tags"><span>Vision</span><span>Cohérence</span><span>Impact</span></div>
+      </div>
+      <div class="scard">
+        <div class="scard-holo"></div>
+        <div class="scard-n">03</div>
+        <div class="scard-ico">◎</div>
+        <h3>Illustration</h3>
+        <p>Illustrations sur mesure pour vos supports — packaging, réseaux, web.</p>
+        <div class="scard-tags"><span>Custom</span><span>Packaging</span><span>Social</span></div>
+      </div>
+      <div class="scard">
+        <div class="scard-holo"></div>
+        <div class="scard-n">04</div>
+        <div class="scard-ico">⬡</div>
+        <h3>Brand Strategy</h3>
+        <p>Positionnement, valeurs, ton de voix. Les fondations avant la création.</p>
+        <div class="scard-tags"><span>Stratégie</span><span>Positionnement</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="works" id="works">
+    <div class="works-head">
+      <span class="label light">— Projets récents</span>
+      <h2>Mon travail<br>parle pour moi <span>♥</span></h2>
+    </div>
+    <div class="wgrid">
+      <div class="wcard big" style="--c:#2a1a3e">
+        <div class="wbg"></div>
+        <div class="wcard-holo-overlay"></div>
+        <div class="winfo">
+          <span class="wcat">Brand Identity ✦</span>
+          <h3>Maison Aurore</h3>
+          <p>Identité visuelle maison de thé</p>
+        </div>
+        <div class="warr">→</div>
+      </div>
+      <div class="wcard" style="--c:#1a2e2a">
+        <div class="wbg"></div>
+        <div class="wcard-holo-overlay"></div>
+        <div class="winfo">
+          <span class="wcat">Illustration ✦</span>
+          <h3>Sauvage Studio</h3>
+          <p>Packaging botanique</p>
+        </div>
+        <div class="warr">→</div>
+      </div>
+      <div class="wcard" style="--c:#E8197D">
+        <div class="wbg"></div>
+        <div class="wcard-holo-overlay"></div>
+        <div class="winfo">
+          <span class="wcat">Branding ✦</span>
+          <h3>Léa Fontaine</h3>
+          <p>Personal branding</p>
+        </div>
+        <div class="warr">→</div>
+      </div>
+      <div class="wcard big" style="--c:#1a1a3e">
+        <div class="wbg"></div>
+        <div class="wcard-holo-overlay"></div>
+        <div class="winfo">
+          <span class="wcat">Direction Artistique ✦</span>
+          <h3>Fold Architecture</h3>
+          <p>Identité studio d'architecture</p>
+        </div>
+        <div class="warr">→</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-orb co1"></div>
+    <div class="contact-orb co2"></div>
+    <div class="contact-inner">
+      <div class="contact-left">
+        <span class="label">— Contact</span>
+        <h2>Votre projet<br>mérite une<br><em>belle histoire</em> ♥</h2>
+        <p>Vous avez un projet en tête ? Je serais ravie d'en discuter.</p>
+        <a href="mailto:raphaelleperrault@gmail.com" class="cemail">raphaelleperrault@gmail.com ✦</a>
+        <div class="csocials">
+          <a href="#">Instagram</a>
+          <a href="#">Behance</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+      <form class="cform" onsubmit="return false">
+        <div class="frow">
+          <div class="fg"><label>Prénom</label><input type="text" placeholder="Marie"/></div>
+          <div class="fg"><label>Nom</label><input type="text" placeholder="Dupont"/></div>
+        </div>
+        <div class="fg"><label>Email</label><input type="email" placeholder="marie@exemple.fr"/></div>
+        <div class="fg">
+          <label>Type de projet</label>
+          <select>
+            <option value="">Choisissez...</option>
+            <option>Brand Identity</option>
+            <option>Logo</option>
+            <option>Illustration</option>
+            <option>Direction Artistique</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="fg"><label>Message ♥</label><textarea placeholder="Parlez-moi de votre projet..."></textarea></div>
+        <button type="submit" class="btn-holo">Envoyer ✦</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="f-logo">Raphaëlle Perrault <span>♥</span></div>
+    <div class="f-links"><a href="#">Instagram</a><a href="#">Behance</a><a href="#">LinkedIn</a></div>
+    <p>© 2025 — Design Graphique & Illustration</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
